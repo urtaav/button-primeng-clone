@@ -1,0 +1,203 @@
+@import "primeicons/primeicons.css";
+.p-button {
+  margin: 0;
+  display: inline-flex;
+  cursor: pointer;
+  user-select: none;
+  align-items: center;
+  justify-content: center;
+  overflow: hidden;
+  position: relative;
+  color: #ffffff;
+  background: #007bff;
+  border: 1px solid #007bff;
+  padding: 0.5rem 1rem;
+  font-size: 1rem;
+  transition: background-color 0.2s, color 0.2s, border-color 0.2s,
+    box-shadow 0.2s;
+  border-radius: 4px;
+}
+
+.p-button:not(:disabled):hover {
+  background: #0056b3;
+  border-color: #0056b3;
+}
+
+.p-button:not(:disabled):active {
+  background: #004085;
+  border-color: #004085;
+}
+
+.p-button:focus {
+  outline: 0 none;
+  outline-offset: 0;
+  box-shadow: 0 0 0 2px #ffffff, 0 0 0 4px #007bff, 0 1px 2px rgba(0, 0, 0, 0.2);
+}
+
+.p-button.p-button-icon-only {
+  width: 2.5rem;
+  padding: 0.5rem 0;
+}
+
+.p-button.p-button-icon-only .p-button-label {
+  visibility: hidden;
+  width: 0;
+  flex-shrink: 0;
+}
+
+.p-button.p-button-loading {
+  pointer-events: none;
+}
+
+.p-button.p-button-raised {
+  box-shadow: 0 3px 1px -2px rgba(0, 0, 0, 0.2), 0 2px 2px 0 rgba(0, 0, 0, 0.14),
+    0 1px 5px 0 rgba(0, 0, 0, 0.12);
+}
+
+.p-button.p-button-rounded {
+  border-radius: 2rem;
+}
+
+.p-button.p-button-outlined {
+  background-color: transparent;
+  color: #007bff;
+  border: 1px solid;
+}
+
+.p-button.p-button-outlined:not(:disabled):hover {
+  background: rgba(0, 123, 255, 0.04);
+  color: #007bff;
+  border: 1px solid;
+}
+
+.p-button.p-button-text {
+  background-color: transparent;
+  color: #007bff;
+  border-color: transparent;
+}
+
+.p-button.p-button-text:not(:disabled):hover {
+  background: rgba(0, 123, 255, 0.04);
+  border-color: transparent;
+  color: #007bff;
+}
+
+.p-button.p-button-plain {
+  background-color: transparent;
+  border-color: transparent;
+  color: #212529;
+}
+
+.p-button.p-button-link {
+  color: #007bff;
+  background: transparent;
+  border: transparent;
+  padding: 0;
+  text-decoration: none;
+}
+
+.p-button.p-button-link:not(:disabled):hover {
+  text-decoration: underline;
+}
+
+/* Severity Styles */
+.p-button.p-button-secondary {
+  background: #6c757d;
+  border-color: #6c757d;
+}
+.p-button.p-button-success {
+  background: #28a745;
+  border-color: #28a745;
+}
+.p-button.p-button-info {
+  background: #17a2b8;
+  border-color: #17a2b8;
+}
+.p-button.p-button-warn {
+  background: #ffc107;
+  border-color: #ffc107;
+  color: #212529;
+}
+.p-button.p-button-danger {
+  background: #dc3545;
+  border-color: #dc3545;
+}
+.p-button.p-button-help {
+  background: #6f42c1;
+  border-color: #6f42c1;
+}
+.p-button.p-button-contrast {
+  background: #212529;
+  border-color: #212529;
+}
+
+/* Size Styles */
+.p-button.p-button-sm {
+  font-size: 0.875rem;
+  padding: 0.25rem 0.5rem;
+}
+.p-button.p-button-lg {
+  font-size: 1.125rem;
+  padding: 0.5rem 1rem;
+}
+
+/* Fluid */
+.p-button.p-button-fluid {
+  width: 100%;
+}
+
+/* Badge */
+.p-badge {
+  background: #007bff;
+  color: #ffffff;
+  font-size: 0.75rem;
+  font-weight: 700;
+  min-width: 1.5rem;
+  height: 1.5rem;
+  line-height: 1.5rem;
+  text-align: center;
+  border-radius: 0.75rem;
+  position: absolute;
+  top: -0.75rem;
+  right: -0.75rem;
+}
+
+.p-badge.p-badge-secondary {
+  background: #6c757d;
+}
+.p-badge.p-badge-success {
+  background: #28a745;
+}
+.p-badge.p-badge-info {
+  background: #17a2b8;
+}
+.p-badge.p-badge-warn {
+  background: #ffc107;
+  color: #212529;
+}
+.p-badge.p-badge-danger {
+  background: #dc3545;
+}
+.p-badge.p-badge-help {
+  background: #6f42c1;
+}
+.p-badge.p-badge-contrast {
+  background: #212529;
+}
+.p-badge.p-badge-primary {
+  background: #007bff;
+}
+
+:host {
+  position: relative;
+  display: inline-block;
+}
+
+
+.section{
+  display: flex
+;
+    align-items: center;
+    flex-direction: row;
+    gap: 10px;
+}
